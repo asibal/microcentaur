@@ -1,10 +1,8 @@
 # Micro Centaur
 
-Port of the [Chow Centaur/Klon Centaur (Jatin Chowdhury/ChowDSP)](https://github.com/jatinchowdhury18/KlonCentaur) as an effect for the Livtra Resona Box.
+Port of [Chow Centaur/Klon Centaur (Jatin Chowdhury/ChowDSP)](https://github.com/jatinchowdhury18/KlonCentaur).
 
-This is meant to be used inside the RBOX95 App on Livtra Resona Box.
-
-Ported using Deepseek V4.1 Flash.
+This is meant to be used as an effect inside the RBOX95 App on Livtra Resona Box.
 
 ## Controls
 
@@ -23,3 +21,5 @@ Only the Traditional and Mono modes are implemented.
 ## License
 
 This project is distributed under the GNU General Public License v3.0 (GPL-3.0) because it is built with the Resona SDK. It includes a port of ChowCentaur (Copyright (c) 2020, jatinchowdhury18), used under the BSD 3-Clause License. See [LICENSE](LICENSE), [LICENSE-ChowCentaur](LICENSE-ChowCentaur), and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+Ported using Deepseek V4.1 Flash.
