@@ -10,8 +10,10 @@ by the GPL-3.0 as well.
 ## ChowCentaur
 
 The DSP in `src/dsp.cpp` is a mono, heap-free port of the "Traditional" mode of
-**ChowCentaur** (<https://github.com/jatinchowdhury18/KlonCentaur>), which is
-distributed under the BSD 3-Clause License:
+**ChowCentaur** (<https://github.com/jatinchowdhury18/KlonCentaur>), Copyright
+(c) 2020, jatinchowdhury18, distributed under the BSD 3-Clause License. The
+full license text is reproduced in
+[LICENSE-ChowCentaur](LICENSE-ChowCentaur) and below:
 
 > BSD 3-Clause License
 >

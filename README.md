@@ -22,4 +22,4 @@ Only the Traditional and Mono modes are implemented.
 
 ## License
 
-This project is licensed under the GNU General Public License v3.0 (GPL-3.0). See [LICENSE](LICENSE). It is built with the Resona SDK; third-party notices are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+This project is distributed under the GNU General Public License v3.0 (GPL-3.0) because it is built with the Resona SDK. It includes a port of ChowCentaur (Copyright (c) 2020, jatinchowdhury18), used under the BSD 3-Clause License. See [LICENSE](LICENSE), [LICENSE-ChowCentaur](LICENSE-ChowCentaur), and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

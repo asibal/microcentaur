@@ -1,4 +1,9 @@
-// dsp.cpp: Klon Centaur / ChowCentaur circuit model (mono, 44.1/48 kHz).
+// dsp.cpp: Micro Centaur — Klon Centaur / ChowCentaur circuit model (mono, 44.1/48 kHz).
+//
+// Portions derived from ChowCentaur (https://github.com/jatinchowdhury18/KlonCentaur):
+// Copyright (c) 2020, jatinchowdhury18. All rights reserved.
+// Licensed under the BSD 3-Clause License; see LICENSE-ChowCentaur and
+// THIRD_PARTY_NOTICES.md.
 //
 // Port of the "Traditional" mode of ChowCentaur 1.4.0:
 //   input buffer -> pre-amp WDF + FF1 -> amplifier stage -> 2x oversampled

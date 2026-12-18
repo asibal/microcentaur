@@ -1,4 +1,7 @@
-// dsp.h: state and entry points for the Klon Centaur / ChowCentaur circuit model.
+// dsp.h: state and entry points for the Micro Centaur circuit model.
+// Includes portions derived from ChowCentaur, Copyright (c) 2020,
+// jatinchowdhury18, licensed under the BSD 3-Clause License (see
+// LICENSE-ChowCentaur).
 #ifndef DSP_H
 #define DSP_H
 
