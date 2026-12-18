@@ -1,0 +1,12 @@
+{
+  "name": "Micro Centaur",
+  "id": "org.rbox95.centaur",
+  "version": "1.0.0",
+  "api": 1,
+  "description": "Port of Chow Centaur (Jatin Chowdhury/ChowDSP)",
+  "sources": [
+    "src/dsp.cpp",
+    "src/ui.cpp",
+    "src/main.cpp"
+  ]
+}
